@@ -68,19 +68,19 @@ fn run(source: &str, ceiling: u64, budget: limits, sink: &mut recorder) -> execu
 fn complete_compiler_editions_return_their_results_and_authored_output() {
     let cases: &[(&[u8], i64, &[u8], usize)] = &[
         (
-            include_bytes!("../../anomalous-program-manifest/fixtures/native/arithmetic.nil"),
+            include_bytes!("../../program-manifest/fixtures/native/arithmetic.nil"),
             42,
             b"",
             15,
         ),
         (
-            include_bytes!("../../anomalous-program-manifest/fixtures/native/console.nil"),
+            include_bytes!("../../program-manifest/fixtures/native/console.nil"),
             0,
             b"Anomalous manifest: hello\n",
             5,
         ),
         (
-            include_bytes!("../../anomalous-program-manifest/fixtures/native/large.nil"),
+            include_bytes!("../../program-manifest/fixtures/native/large.nil"),
             79,
             b"",
             244,
